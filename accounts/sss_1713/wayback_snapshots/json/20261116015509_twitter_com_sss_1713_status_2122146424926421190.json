@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1254605353838231553",
+    "conversation_id": "2122146424926421190",
+    "created_at": "2026-11-16T01:55:09.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T02:55:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122146424926421190"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/linaei6g/statu…",
+          "end": 70,
+          "expanded_url": "https://twitter.com/linaei6g/status/2121628872169181439",
+          "start": 47,
+          "url": "https://t.co/JmCZQ3Fun0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122146424926421190",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121628872169181439",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我外婆家里哥哥姐姐和长辈都识字，到她就没再上过学了，为数不多会写的字是“毛主席万岁”之类的。 https://t.co/JmCZQ3Fun0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 760,
+        "media_key": "3_2121628861624672256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGKNXJa4AASuBB.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1254605353838231553",
+        "conversation_id": "2122146424926421190",
+        "created_at": "2026-11-16T01:55:09.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T02:55:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122146424926421190"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/linaei6g/statu…",
+              "end": 70,
+              "expanded_url": "https://twitter.com/linaei6g/status/2121628872169181439",
+              "start": 47,
+              "url": "https://t.co/JmCZQ3Fun0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122146424926421190",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121628872169181439",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我外婆家里哥哥姐姐和长辈都识字，到她就没再上过学了，为数不多会写的字是“毛主席万岁”之类的。 https://t.co/JmCZQ3Fun0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121628861624672256"
+          ]
+        },
+        "author_id": "2091849876154023937",
+        "conversation_id": "2121628872169181439",
+        "created_at": "2026-11-14T15:38:35.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T16:38:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121628872169181439"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mzrxXOoJlx",
+              "end": 61,
+              "expanded_url": "https://x.com/LinAei6g/status/2121628872169181439/photo/1",
+              "media_key": "3_2121628861624672256",
+              "start": 38,
+              "url": "https://t.co/mzrxXOoJlx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121628872169181439",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121628861624672256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 96,
+          "impression_count": 137878,
+          "like_count": 1281,
+          "quote_count": 4,
+          "reply_count": 101,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "腊左还能再离谱点吗？\n批斗成个例都来了，你当毛腊肉的文化大革命搞了个棍母啊 https://t.co/mzrxXOoJlx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-27T02:56:50.000Z",
+        "description": "卑鄙是卑鄙者的通行证，高尚是高尚者的墓志铭",
+        "id": "1254605353838231553",
+        "is_identity_verified": false,
+        "location": "    Regnum Caelorum",
+        "most_recent_tweet_id": "2122146424926421190",
+        "name": "1713✝️❤️‍🔥",
+        "pinned_tweet_id": "2057299489778499665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254605353838231553/1685890513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745959212579008512/U93V3KMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6120,
+          "following_count": 813,
+          "like_count": 58602,
+          "listed_count": 18,
+          "media_count": 1165,
+          "tweet_count": 10006
+        },
+        "url": "",
+        "username": "sss_1713",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-24T11:28:00.000Z",
+        "description": "艱難苦恨繁霜鬢，潦倒新停濁酒杯。\n\n二号避难机欢迎互fo喵 @TAO1942\n友LGBTQ+友宗教人士友平权 不尊重任何一个的婉拒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 30,
+                "username": "TAO1942"
+              }
+            ]
+          }
+        },
+        "id": "2091849876154023937",
+        "is_identity_verified": false,
+        "location": "距离你12.21公里",
+        "most_recent_tweet_id": "2122098784071291243",
+        "name": "一朝往事随流水",
+        "pinned_tweet_id": "2121588797620081112",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091849876154023937/1794233364",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117941495789654017/7dVu4xte_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 534,
+          "following_count": 59,
+          "like_count": 3939,
+          "listed_count": 0,
+          "media_count": 44,
+          "tweet_count": 509
+        },
+        "url": "",
+        "username": "LinAei6g",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

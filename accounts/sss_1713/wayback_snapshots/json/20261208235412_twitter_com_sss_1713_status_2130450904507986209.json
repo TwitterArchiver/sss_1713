@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1254605353838231553",
+    "conversation_id": "2130450904507986209",
+    "created_at": "2026-12-08T23:54:12.000Z",
+    "display_text_range": [
+      0,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T00:54:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130450904507986209"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "14257544",
+          "start": 3,
+          "username": "foundingleaderh"
+        },
+        {
+          "end": 35,
+          "id": "1072109417200414720",
+          "start": 21,
+          "username": "wangzhian8848"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130450904507986209",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130285446190285188",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @foundingleaderh: @wangzhian8848 你他妈的怎么爹味这么重，又来教受害者家属该怎么花钱了。你自己捐钱成立个基金会啊傻逼。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1254605353838231553",
+        "conversation_id": "2130450904507986209",
+        "created_at": "2026-12-08T23:54:12.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T00:54:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130450904507986209"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "14257544",
+              "start": 3,
+              "username": "foundingleaderh"
+            },
+            {
+              "end": 35,
+              "id": "1072109417200414720",
+              "start": 21,
+              "username": "wangzhian8848"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130450904507986209",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130285446190285188",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @foundingleaderh: @wangzhian8848 你他妈的怎么爹味这么重，又来教受害者家属该怎么花钱了。你自己捐钱成立个基金会啊傻逼。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "14257544",
+        "conversation_id": "2130284597233811904",
+        "created_at": "2026-12-08T12:56:43.000Z",
+        "display_text_range": [
+          15,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T13:56:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130285446190285188"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1072109417200414720",
+              "start": 0,
+              "username": "wangzhian8848"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130285446190285188",
+        "in_reply_to_user_id": "1072109417200414720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 41169,
+          "like_count": 1249,
+          "quote_count": 0,
+          "reply_count": 25,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130284597233811904",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wangzhian8848 你他妈的怎么爹味这么重，又来教受害者家属该怎么花钱了。你自己捐钱成立个基金会啊傻逼。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-27T02:56:50.000Z",
+        "description": "卑鄙是卑鄙者的通行证，高尚是高尚者的墓志铭",
+        "id": "1254605353838231553",
+        "is_identity_verified": false,
+        "location": "    Regnum Caelorum",
+        "most_recent_tweet_id": "2130450904507986209",
+        "name": "1713✝️❤️‍🔥",
+        "pinned_tweet_id": "2057299489778499665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254605353838231553/1685890513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745959212579008512/U93V3KMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6094,
+          "following_count": 803,
+          "like_count": 58716,
+          "listed_count": 18,
+          "media_count": 1169,
+          "tweet_count": 10022
+        },
+        "url": "",
+        "username": "sss_1713",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-03-30T11:13:16.000Z",
+        "description": "",
+        "id": "14257544",
+        "is_identity_verified": false,
+        "location": "Honolulu, HI",
+        "most_recent_tweet_id": "2130441521065546197",
+        "name": "開國領袖華國鋒",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1802899983190167552/ptwjuDhk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 970,
+          "following_count": 405,
+          "like_count": 6404,
+          "listed_count": 13,
+          "media_count": 355,
+          "tweet_count": 7500
+        },
+        "url": "",
+        "username": "foundingleaderh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-10T12:42:58.000Z",
+        "description": "调查记者，主持人。油管频道地址：https://t.co/WfO3vZ0ygY?amp=1，Facebook地址：https://t.co/QO4mprdzUL，TikTok地址：https://t.co/chl5sh7Cfa",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "",
+                "end": 23,
+                "expanded_url": "",
+                "start": 0,
+                "url": "https://t.co/DrbI80kqkz"
+              }
+            ]
+          }
+        },
+        "id": "1072109417200414720",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2130309415450656960",
+        "name": "王局志安",
+        "pinned_tweet_id": "1876486307205251482",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1072109417200414720/1544452109",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1527433965824802816/PgXCsVL6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1542875,
+          "following_count": 686,
+          "like_count": 2479,
+          "listed_count": 4256,
+          "media_count": 7608,
+          "tweet_count": 22255
+        },
+        "url": "https://t.co/DrbI80kqkz",
+        "username": "wangzhian8848",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

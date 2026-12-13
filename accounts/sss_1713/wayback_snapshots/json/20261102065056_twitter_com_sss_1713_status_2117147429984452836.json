@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1254605353838231553",
+    "conversation_id": "2117147429984452836",
+    "created_at": "2026-11-02T06:50:56.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T07:50:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117147429984452836"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hahanmeukry/st…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/hahanmeukry/status/2117042085404742013",
+          "start": 11,
+          "url": "https://t.co/zZrDsWnKWv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117147429984452836",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117042085404742013",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "逃出布迪秀删减片段。 https://t.co/zZrDsWnKWv"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12004,
+        "height": 488,
+        "media_key": "13_2116748002610270208",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116748002610270208/img/J8D0XbUnwRzrv7gu.jpg",
+        "public_metrics": {
+          "view_count": 95816
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116748002610270208/vid/avc1/490x270/GmvqsBtW5PIIFwPR.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116748002610270208/vid/avc1/654x360/4owpPnCx0X3KPsMO.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116748002610270208/vid/avc1/888x488/gWRvF8RWukhxiTyW.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116748002610270208/pl/bjca1pyAJesEP6r9.m3u8?tag=14"
+          }
+        ],
+        "width": 888
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1254605353838231553",
+        "conversation_id": "2117147429984452836",
+        "created_at": "2026-11-02T06:50:56.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T07:50:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117147429984452836"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hahanmeukry/st…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/hahanmeukry/status/2117042085404742013",
+              "start": 11,
+              "url": "https://t.co/zZrDsWnKWv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117147429984452836",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117042085404742013",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "逃出布迪秀删减片段。 https://t.co/zZrDsWnKWv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116748002610270208"
+          ],
+          "media_source_tweet_id": [
+            "2116748099603530126"
+          ]
+        },
+        "author_id": "521779441",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117042085404742013",
+        "created_at": "2026-11-01T23:52:20.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T00:52:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117042085404742013"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TfzITewPKG",
+              "end": 23,
+              "expanded_url": "https://x.com/hahahhceec2g/status/2116748099603530126/video/1",
+              "media_key": "13_2116748002610270208",
+              "start": 0,
+              "url": "https://t.co/TfzITewPKG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117042085404742013",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "description": "",
+            "media_key": "13_2116748002610270208",
+            "title": ""
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 640,
+          "impression_count": 179009,
+          "like_count": 2137,
+          "quote_count": 4,
+          "reply_count": 23,
+          "retweet_count": 169
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/TfzITewPKG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-27T02:56:50.000Z",
+        "description": "卑鄙是卑鄙者的通行证，高尚是高尚者的墓志铭",
+        "id": "1254605353838231553",
+        "is_identity_verified": false,
+        "location": "    Regnum Caelorum",
+        "most_recent_tweet_id": "2117147429984452836",
+        "name": "1713✝️❤️‍🔥",
+        "pinned_tweet_id": "2057299489778499665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254605353838231553/1685890513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745959212579008512/U93V3KMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6124,
+          "following_count": 813,
+          "like_count": 58571,
+          "listed_count": 18,
+          "media_count": 1162,
+          "tweet_count": 9988
+        },
+        "url": "",
+        "username": "sss_1713",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-03-11T23:36:54.000Z",
+        "description": "cada qual com seu drama :3\nhttps://t.co/3qZlfReiPy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ask.fm/meudramameu",
+                "end": 50,
+                "expanded_url": "http://ask.fm/meudramameu",
+                "start": 27,
+                "url": "https://t.co/3qZlfReiPy"
+              }
+            ]
+          }
+        },
+        "id": "521779441",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117042085404742013",
+        "name": "umadramática",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2417143957/6vx4mo0vp7t8rw7nu45m_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 687,
+          "following_count": 533,
+          "like_count": 12,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 349
+        },
+        "url": "",
+        "username": "Hahanmeukry",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

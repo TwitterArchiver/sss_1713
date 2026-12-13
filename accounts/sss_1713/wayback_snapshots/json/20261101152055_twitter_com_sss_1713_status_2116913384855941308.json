@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1254605353838231553",
+    "conversation_id": "2116913384855941308",
+    "created_at": "2026-11-01T15:20:55.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T16:20:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116913384855941308"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/rococo90933671…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/rococo90933671/status/2116447216382673352",
+          "start": 13,
+          "url": "https://t.co/3RAdsNhceR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116913384855941308",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116447216382673352",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这婴儿倒了八辈子的血霉了 https://t.co/3RAdsNhceR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1399,
+        "media_key": "3_2116447192219365376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV8hggYbsAAr-lM.jpg",
+        "width": 1843
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1254605353838231553",
+        "conversation_id": "2116913384855941308",
+        "created_at": "2026-11-01T15:20:55.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:20:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116913384855941308"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rococo90933671…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/rococo90933671/status/2116447216382673352",
+              "start": 13,
+              "url": "https://t.co/3RAdsNhceR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116913384855941308",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116447216382673352",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这婴儿倒了八辈子的血霉了 https://t.co/3RAdsNhceR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116447192219365376"
+          ]
+        },
+        "author_id": "1303335410609790976",
+        "conversation_id": "2116447216382673352",
+        "created_at": "2026-10-31T08:28:32.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T09:28:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116447216382673352"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Scfq9qGo5S",
+              "end": 154,
+              "expanded_url": "https://x.com/Rococo90933671/status/2116447216382673352/photo/1",
+              "media_key": "3_2116447192219365376",
+              "start": 131,
+              "url": "https://t.co/Scfq9qGo5S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116447216382673352",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116447192219365376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "世界之大，无猎奇不有\n\n据博主本人称，17岁小太妹怀孕了，搁医院走廊羊水破了，\n\n但是同时她又骨折了，而孕妇没法做骨折手术，\n\n然后她妈就骂她“让你不知检点，乱搞就算了，还怀了，这下好了，腿断了都没法给你接上”\n\n然后就踹了小太妹肚子一脚，小太妹羊水直接破了，\n\n然后婴儿就直接生出来了，她妈尖叫一声，吼了一句“你要死啊”\n\n然后捡起婴儿就朝小太妹脑袋砸过去了，\n\n直接砸……砸烂了……"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 255,
+          "impression_count": 332716,
+          "like_count": 1581,
+          "quote_count": 17,
+          "reply_count": 280,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "世界之大，无猎奇不有\n\n据博主本人称，17岁小太妹怀孕了，搁医院走廊羊水破了，\n\n但是同时她又骨折了，而孕妇没法做骨折手术，\n\n然后她妈就骂她“让你不知检点，乱搞就算了，还怀了，这下好了，腿断了都没法给你接上”\n\n然后就踹了小太妹肚子一脚，小太妹羊水直接破了， https://t.co/Scfq9qGo5S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-27T02:56:50.000Z",
+        "description": "卑鄙是卑鄙者的通行证，高尚是高尚者的墓志铭",
+        "id": "1254605353838231553",
+        "is_identity_verified": false,
+        "location": "    Regnum Caelorum",
+        "most_recent_tweet_id": "2116913384855941308",
+        "name": "1713✝️❤️‍🔥",
+        "pinned_tweet_id": "2057299489778499665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254605353838231553/1685890513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745959212579008512/U93V3KMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6123,
+          "following_count": 812,
+          "like_count": 58521,
+          "listed_count": 18,
+          "media_count": 1161,
+          "tweet_count": 9986
+        },
+        "url": "",
+        "username": "sss_1713",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-08T14:12:46.000Z",
+        "description": "24岁，但不是学生，因为本科已退学。十七年war3玩家、语言爱好者，梦想是成为polyglot。椎名林檎を愛する。互fo可以私信来要，别藏着掖着，想和大家交朋友哦。不会屏蔽任何人，因为没有这种习惯。Langues: 🇬🇧🇯🇵🇫🇷。大狐帝国为十多年前的初中时代作为历史爱好者的自创设定",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/rococo90933671",
+                "end": 23,
+                "expanded_url": "https://ngl.link/rococo90933671",
+                "start": 0,
+                "url": "https://t.co/FNHXVrsXJh"
+              }
+            ]
+          }
+        },
+        "id": "1303335410609790976",
+        "is_identity_verified": false,
+        "location": "IP属地：大狐京师文华殿",
+        "most_recent_tweet_id": "2116900152661434700",
+        "name": "大狐帝国史官邹智萱（笔名段歌文）",
+        "pinned_tweet_id": "2084662210375344389",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1303335410609790976/1756193334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1960243028746280960/c3BZrJmy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16167,
+          "following_count": 3315,
+          "like_count": 56762,
+          "listed_count": 48,
+          "media_count": 6233,
+          "tweet_count": 29734
+        },
+        "url": "https://t.co/FNHXVrsXJh",
+        "username": "Rococo90933671",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117055668519583744"
+      ],
+      "media_source_tweet_id": [
+        "2117062887575257243"
+      ]
+    },
+    "author_id": "1254605353838231553",
+    "conversation_id": "2117094670455218484",
+    "created_at": "2026-11-02T03:21:17.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T04:21:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117094670455218484"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/IBIEKuUWt8",
+          "end": 31,
+          "expanded_url": "https://x.com/shizidada/status/2117062887575257243/photo/1",
+          "media_key": "3_2117055668519583744",
+          "start": 8,
+          "url": "https://t.co/IBIEKuUWt8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117094670455218484",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117055668519583744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "徐建鹏都来了。 https://t.co/IBIEKuUWt8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2117055668519583744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWFK6fPWQAAJu7h.jpg",
+        "width": 944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117055668519583744"
+          ],
+          "media_source_tweet_id": [
+            "2117062887575257243"
+          ]
+        },
+        "author_id": "1254605353838231553",
+        "conversation_id": "2117094670455218484",
+        "created_at": "2026-11-02T03:21:17.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T04:21:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117094670455218484"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IBIEKuUWt8",
+              "end": 31,
+              "expanded_url": "https://x.com/shizidada/status/2117062887575257243/photo/1",
+              "media_key": "3_2117055668519583744",
+              "start": 8,
+              "url": "https://t.co/IBIEKuUWt8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117094670455218484",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117055668519583744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "徐建鹏都来了。 https://t.co/IBIEKuUWt8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117055668519583744"
+          ]
+        },
+        "author_id": "2861767321",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2117062887575257243",
+        "created_at": "2026-11-02T01:15:00.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T02:15:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117062887575257243"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/k4mIPT7QY2",
+              "end": 33,
+              "expanded_url": "https://x.com/shizidada/status/2117062887575257243/photo/1",
+              "media_key": "3_2117055668519583744",
+              "start": 10,
+              "url": "https://t.co/k4mIPT7QY2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117062887575257243",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117055668519583744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 25962,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "凌晨的抖音就是野😅 https://t.co/k4mIPT7QY2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-27T02:56:50.000Z",
+        "description": "卑鄙是卑鄙者的通行证，高尚是高尚者的墓志铭",
+        "id": "1254605353838231553",
+        "is_identity_verified": false,
+        "location": "    Regnum Caelorum",
+        "most_recent_tweet_id": "2117094670455218484",
+        "name": "1713✝️❤️‍🔥",
+        "pinned_tweet_id": "2057299489778499665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254605353838231553/1685890513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745959212579008512/U93V3KMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6124,
+          "following_count": 812,
+          "like_count": 58555,
+          "listed_count": 18,
+          "media_count": 1162,
+          "tweet_count": 9987
+        },
+        "url": "",
+        "username": "sss_1713",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118588508399079424"
+      ]
+    },
+    "author_id": "1254605353838231553",
+    "conversation_id": "2118588540334600553",
+    "created_at": "2026-11-06T06:17:24.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T07:17:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118588540334600553"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/2luvp1vPQN",
+          "end": 29,
+          "expanded_url": "https://x.com/sss_1713/status/2118588540334600553/photo/1",
+          "media_key": "3_2118588508399079424",
+          "start": 6,
+          "url": "https://t.co/2luvp1vPQN"
+        },
+        {
+          "display_url": "x.com/cha747888/stat…",
+          "end": 53,
+          "expanded_url": "https://twitter.com/cha747888/status/2118272377310044298",
+          "start": 30,
+          "url": "https://t.co/ls2EZKujb2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118588540334600553",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2118588508399079424"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118272377310044298",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我草。。。 https://t.co/2luvp1vPQN https://t.co/ls2EZKujb2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2305,
+        "media_key": "3_2118588508399079424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWa9BgxaEAABbJE.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118588508399079424"
+          ]
+        },
+        "author_id": "1254605353838231553",
+        "conversation_id": "2118588540334600553",
+        "created_at": "2026-11-06T06:17:24.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T07:17:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118588540334600553"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2luvp1vPQN",
+              "end": 29,
+              "expanded_url": "https://x.com/sss_1713/status/2118588540334600553/photo/1",
+              "media_key": "3_2118588508399079424",
+              "start": 6,
+              "url": "https://t.co/2luvp1vPQN"
+            },
+            {
+              "display_url": "x.com/cha747888/stat…",
+              "end": 53,
+              "expanded_url": "https://twitter.com/cha747888/status/2118272377310044298",
+              "start": 30,
+              "url": "https://t.co/ls2EZKujb2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118588540334600553",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118588508399079424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118272377310044298",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我草。。。 https://t.co/2luvp1vPQN https://t.co/ls2EZKujb2"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024405719940820992",
+        "conversation_id": "2118272377310044298",
+        "created_at": "2026-11-05T09:21:05.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T10:21:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118272377310044298"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118272377310044298",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "改变中国走向的一场诡异车祸\n\n         2012年北京“保福寺桥法拉利车祸”，是改变当代中国政治格局的重大转折点之一。这场由于豪车、裸露、特权等元素交织的致命车祸，其发生的前因后果、涉及的神秘女性身份以及幕后极其隐秘而残酷的处理过程如下：\n\n一、 事件前因：特权阶层的隐秘狂欢与政治背景\n\n        政治大背景： 2012年正值中共十八大召开前夕，是高层权力换届的关键敏感期。时任中央办公厅主任（相当于“中南海大内总管”）的令计划深得时任最高领导人信任，原本政治仕途一片光明，被视为晋升中央政治局委员或常委的热门人选。\n        主角身份： 令计划的独生子令谷（当时23岁，化名“王子云”），正在北京大学求学。尽管其父在公众面前树立了严谨、低调的形象，但令谷在京城过着奢华的特权生活。\n\n        车上两名女性的真实背景：\n         车内的两名女性并非此前坊间谣传的无名车模，而是均有着良好家庭背景和高学历的藏族精英家庭子女：扎西卓玛（25岁）： 毕业于中央民族大学。其父亲是青海省公安厅副厅长。\n        杨吉（25岁）： 毕业于中国政法大学，在校期间被公认为“政法大学校校花”，容貌极其出众。她的父亲是青海藏区一位享有极高声誉的著名活佛。\n        与令谷的关系： 据令谷在北大的同学和朋友圈证实，这两名藏族姑娘并不是令谷的女朋友。令谷由于家世显赫，在北京过着被各种利益引诱和诱惑包围的生活。事发前，几人是在京城特权圈子的隐秘聚会后一同乘车离开。\n\n二、 突发后果：惨烈的致命车祸\n车祸发生与致命诱因：\n         2012年3月18日凌晨4点10分左右，北京刚刚下过一场暴雪。出事的黑色法拉利458 Spider是一款双门双座（仅限乘2人）的敞篷跑车。当晚，令谷却在狭小的正副驾驶座之间同时塞进了两名女性（即“一男二女”挤在两座车内）。车辆行驶至北京市海淀区北四环保福寺桥东南角时，由于超速、路面湿滑以及严重超载，坐在中间的女性乘客因离心力倒向左侧，直接压迫并干扰了令谷的驾驶操作。跑车瞬间彻底失控，猛烈撞击桥体南侧墙壁和北侧护栏，巨大的冲击力导致车身当场断裂解体，发动机飞出并起火燃烧。\n        惨烈的伤亡情况：令谷： 驾驶员令谷因伤势过重当场死亡。媒体与后续报道指出，车祸发生时，车内人员衣衫不整。\n       扎西卓玛： 伤势主要集中在腹部（肚破肠流），但由于救治及时，在数月治疗后伤愈脱离生命危险，随后被秘密送回青海老家疗养。\n         杨吉： 伤势最为惨烈，全身多处骨折（腿断三截、手臂折断），半身被车辆起火大面积烧焦，头发全被烧光。她在医院昏迷了整整两个星期才苏醒，被迫截肢（失去双腿），且腰部以下终身瘫痪。据知情人透露，杨吉在医院醒来得知开车的令谷已经车祸身亡时，表现得极其冷漠与愤懑，对身旁人吐露：“随他去，不关我事！”\n\n网络全面封锁：\n         事故发生后，《北京晚报》等地方媒体曾进行了简短的豆腐块式报道，但由于涉及“法拉利”、“豪车”、“衣衫不整”等极度敏感信息，且死者身份特殊，几小时内“法拉利”一词在社交媒体（如新浪微博）上彻底遭到全面屏蔽与封锁。\n\n三、 违规处理过程：瞒天过海的拙劣掩盖与神秘灭口\n\n         面对足以毁灭自己政治前途的突发丑闻，令计划选择利用手中的特权进行了一系列违规的危机公关与政治操弄：\n         擅权动用中央警卫局：\n         令计划在得知车祸后，并未通过正常的公安交管渠道处理，而是私自违规调动了负责中共最高层安保的中央警卫局前往封锁现场。此举在当时引发了北京军警系统的混乱，甚至一度让外界误传北京爆发了“军事政变”。\n          更改身份与欺瞒最高领导层：\n          在令计划的授意下，警方在车祸登记表上更改了死者的姓名，将令谷的真实姓氏隐去（登记为“王子云”），试图瞒天过海。此后甚至有人盗用令谷的社交媒体账号发布“谢谢，安好，勿念”的动态，制造其仍然在世的假象。为了不影响自己的晋升，令计划对时任最高领导人胡锦涛隐瞒了独子车祸身亡的真相。车祸发生后的第二天（3月19日），令计划按时出席了全国民政会议，在会场上神色自若、谈笑风生。他甚至一度将儿子的遗体长期冷冻在太平间，不举丧、不火化。\n\n与周永康达成政治盟约与中石油千万“封口费”：\n        由于动用中央警卫局一事无法完全抹去痕迹，令计划为了掩盖死因，与时任政法委书记周永康达成了政治盟约。周永康协助其压制政法系统的调查。同时，为了安抚两名在藏区有巨大影响力的藏族女性家族（一个是公安厅副厅长，一个是当地活佛），周永康授意时任中石油董事长蒋洁敏，直接从中石油集团的公款账上秘密划拨了数以千万元计的金钱，汇入两名女子家属的银行账户作为封口补偿，要求其不得向外界透露任何车祸内幕。\n\n        杨吉康复期间的“神秘暴毙”：\n        2012年8月前后，原本伤势严重的杨吉奇迹般地逐渐恢复。在北京接受疗养期间，她因感到寂寞，开始频繁使用手机给同学和朋友发短信、微信，聊起车祸当晚发生的事。就在杨吉神志清醒、医生已向家属宣布其“彻底脱离危险期”后不久的9月，杨吉突然在医院感到不适。在被医生注射了一支不明针剂后，杨吉当即陷入猝死。 这一极其反常的死亡，在当时被京城和海外舆论普遍质疑是背后势力为了“彻底灭口”而实施的政治谋杀。\n\n       骨灰禁归与全面监控：\n        杨吉死后，处理过程极为反常和强硬。官方不准其家属追究死因，丧礼食宿虽然由官方全包，但严禁任何人拍照。杨吉的遗体被迅速就地火化，甚至严禁家属将她的骨灰带回青海藏区家乡。她的父母随后被强行安排送至四川成都暂住，处于长期的变相监视居住状态。\n\n四、 最终结局：纸包不住火，政治帝国坍塌\n\n        令计划精心编织的掩盖网络最终由于漏洞百出而破产。\n        几个人月后，江泽民等党内元老逐步获悉了车祸真相，并对令计划动用中央警卫局掩盖私利、欺瞒中央、甚至挪用国企公款封口的行为感到震惊与愤怒。元老们向胡锦涛施加了巨大的政治压力。2012年9月（换届前夕，也正是杨吉神秘死亡的时间节点），令计划被正式免去中央办公厅主任这一要职，调任边缘化的中央统战部部长，其政治生命实际上提前宣告终结。\n\n         这场车祸成了推倒骨牌的第一只手，顺藤摸瓜地揭开了以令计划为核心的山西籍高官官商勾结网络（即“西山会”）。2014年12月，令计划正式接受组织调查。2016年7月，令计划因受贿罪、非法获取国家秘密罪、滥用职权罪被判处无期徒刑。这场发生在深夜的豪车车祸，彻底改写了当时中国最高层的权力继承轨迹与接班人格局。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 844,
+          "impression_count": 534166,
+          "like_count": 1223,
+          "quote_count": 6,
+          "reply_count": 45,
+          "retweet_count": 65
+        },
+        "reply_settings": "everyone",
+        "text": "改变中国走向的一场诡异车祸\n\n         2012年北京“保福寺桥法拉利车祸”，是改变当代中国政治格局的重大转折点之一。这场由于豪车、裸露、特权等元素交织的致命车祸，其发生的前因后果、涉及的神秘女性身份以及幕后极其隐秘而残酷的处理过程如下：\n\n一、 事件前因：特权阶层的隐秘狂欢与政治背景"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-27T02:56:50.000Z",
+        "description": "卑鄙是卑鄙者的通行证，高尚是高尚者的墓志铭",
+        "id": "1254605353838231553",
+        "is_identity_verified": false,
+        "location": "    Regnum Caelorum",
+        "most_recent_tweet_id": "2118588540334600553",
+        "name": "1713✝️❤️‍🔥",
+        "pinned_tweet_id": "2057299489778499665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254605353838231553/1685890513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745959212579008512/U93V3KMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6119,
+          "following_count": 814,
+          "like_count": 58665,
+          "listed_count": 18,
+          "media_count": 1163,
+          "tweet_count": 9998
+        },
+        "url": "",
+        "username": "sss_1713",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-19T08:48:42.000Z",
+        "description": "只谈投资",
+        "id": "2024405719940820992",
+        "is_identity_verified": false,
+        "location": "Kanagawa-ken, Japan",
+        "most_recent_tweet_id": "2118588137660428500",
+        "name": "黑澀會投資觀察",
+        "pinned_tweet_id": "2109891288019644641",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024405719940820992/1787730995",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060028783185596416/aXMvONhw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8095,
+          "following_count": 4064,
+          "like_count": 15389,
+          "listed_count": 13,
+          "media_count": 1552,
+          "tweet_count": 23270
+        },
+        "url": "",
+        "username": "cha747888",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,533 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1254605353838231553",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2122148679201194135",
+    "created_at": "2026-11-16T02:04:07.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T03:04:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122148679201194135"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jielijian/stat…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/jielijian/status/2121770455908467146",
+          "start": 28,
+          "url": "https://t.co/Ud3iAnfjk2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122148679201194135",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121770455908467146",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "户晨风也没说要打倒习啊，直播连线的时候不挂的挺快的吗。 https://t.co/Ud3iAnfjk2"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14705,
+        "height": 1280,
+        "media_key": "13_2121770418025422848",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121770418025422848/img/CEnR2eDW7J3Zk76N.jpg",
+        "public_metrics": {
+          "view_count": 15833
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121770418025422848/vid/avc1/320x568/iHS7YG2QvA45a0rL.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121770418025422848/vid/avc1/480x852/XlDV1GBdX0RMuJky.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121770418025422848/vid/avc1/720x1280/bLOy0m1PIac3fzLr.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121770418025422848/pl/EpOLKKwoUXq6bK4A.m3u8?v=e19"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1369,
+        "media_key": "3_2121770418012864512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXIK9ByWwAA6ltl.jpg",
+        "width": 944
+      },
+      {
+        "height": 720,
+        "media_key": "3_2121770417991909377",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXIK9BtXAAERsBs.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2121770417996095488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXIK9BuW4AAKFHn.jpg",
+        "width": 1128
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1254605353838231553",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2122148679201194135",
+        "created_at": "2026-11-16T02:04:07.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T03:04:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122148679201194135"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jielijian/stat…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/jielijian/status/2121770455908467146",
+              "start": 28,
+              "url": "https://t.co/Ud3iAnfjk2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122148679201194135",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121770455908467146",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "户晨风也没说要打倒习啊，直播连线的时候不挂的挺快的吗。 https://t.co/Ud3iAnfjk2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121770418025422848",
+            "3_2121770418012864512",
+            "3_2121770417991909377",
+            "3_2121770417996095488"
+          ]
+        },
+        "author_id": "1142470160206434306",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2121770455908467146",
+        "created_at": "2026-11-15T01:01:11.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T02:01:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121770455908467146"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FPnMuzQXUE",
+              "end": 104,
+              "expanded_url": "https://x.com/jielijian/status/2121770455908467146/video/1",
+              "media_key": "13_2121770418025422848",
+              "start": 81,
+              "url": "https://t.co/FPnMuzQXUE"
+            },
+            {
+              "display_url": "pic.x.com/FPnMuzQXUE",
+              "end": 104,
+              "expanded_url": "https://x.com/jielijian/status/2121770455908467146/photo/2",
+              "media_key": "3_2121770418012864512",
+              "start": 81,
+              "url": "https://t.co/FPnMuzQXUE"
+            },
+            {
+              "display_url": "pic.x.com/FPnMuzQXUE",
+              "end": 104,
+              "expanded_url": "https://x.com/jielijian/status/2121770455908467146/photo/3",
+              "media_key": "3_2121770417991909377",
+              "start": 81,
+              "url": "https://t.co/FPnMuzQXUE"
+            },
+            {
+              "display_url": "pic.x.com/FPnMuzQXUE",
+              "end": 104,
+              "expanded_url": "https://x.com/jielijian/status/2121770455908467146/photo/4",
+              "media_key": "3_2121770417996095488",
+              "start": 81,
+              "url": "https://t.co/FPnMuzQXUE"
+            },
+            {
+              "display_url": "x.com/jielijian/stat…",
+              "end": 128,
+              "expanded_url": "https://twitter.com/jielijian/status/2120875019144147397",
+              "start": 105,
+              "url": "https://t.co/y0FgmAgfCw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121770455908467146",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121770418025422848"
+          },
+          {
+            "media_key": "3_2121770418012864512"
+          },
+          {
+            "media_key": "3_2121770417991909377"
+          },
+          {
+            "media_key": "3_2121770417996095488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "去年網絡公開批評“習近平是獨裁者”河北少年张琪沅再一次發來求救視頻，告訴外界因為他以年滿十六週歲，中國政府有可能會採取刑事拘留逮捕、呼籲告知美國駐華大使館關注。\n\n去年七月15歲河北少年张琪沅公開連線網紅戶晨風詢問對習近平的看法、批評“習近平是獨裁者”嗎？隨即被逮捕，由於未成年達到16歲刑事拘留年齡，被河北警察及國安先後非法關押在河北第六人民醫院（精神病醫院）、及河北春雨學校(特殊學校軍事全封閉針對問題少年)迫害學校，很多都是警方及當地政府強制送達關押，被稱為河北少管所。\n大家請持續關注河北少年张琪沅安全、中國政府立即停止各種拘禁和迫害，釋放张琪沅與家人團聚。\n\n2025年7月张琪沅在被警方綁架之前曾經發出身分證和不自殺聲明向我求助。\n聲明如下：本人张琪沅2010年11月04日出生，不會自殺沒有任何疾病，實名支持戶晨風打倒習近平！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 30761,
+          "like_count": 200,
+          "quote_count": 4,
+          "reply_count": 17,
+          "retweet_count": 28
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120875019144147397",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "去年網絡公開批評“習近平是獨裁者”河北少年张琪沅再一次發來求救視頻，告訴外界因為他以年滿十六週歲，中國政府有可能會採取刑事拘留逮捕、呼籲告知美國駐華大使館關注。 https://t.co/FPnMuzQXUE https://t.co/y0FgmAgfCw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-27T02:56:50.000Z",
+        "description": "卑鄙是卑鄙者的通行证，高尚是高尚者的墓志铭",
+        "id": "1254605353838231553",
+        "is_identity_verified": false,
+        "location": "    Regnum Caelorum",
+        "most_recent_tweet_id": "2122148679201194135",
+        "name": "1713✝️❤️‍🔥",
+        "pinned_tweet_id": "2057299489778499665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254605353838231553/1685890513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745959212579008512/U93V3KMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6121,
+          "following_count": 812,
+          "like_count": 58604,
+          "listed_count": 18,
+          "media_count": 1165,
+          "tweet_count": 10007
+        },
+        "url": "",
+        "username": "sss_1713",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-06-22T16:31:27.000Z",
+        "description": "共產黨酷刑迫害達52天， 死亡門口遊蕩重獲新生、上帝安排生命責任與全球萬惡之源中共法西斯戰鬥到底、感謝美國和人民給予安全守護、結束中共極權暴政，建民主自由法治人權至上中國，請私信新聞及受中共迫害受害者投稿、反共捍衛人權電報群https://t.co/BeCkAdVZMh",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+M6HMVLqBwp5kM…",
+                "end": 135,
+                "expanded_url": "https://t.me/+M6HMVLqBwp5kMzhl",
+                "start": 112,
+                "url": "https://t.co/BeCkAdVZMh"
+              }
+            ]
+          }
+        },
+        "id": "1142470160206434306",
+        "is_identity_verified": false,
+        "location": "USA",
+        "most_recent_tweet_id": "2122096498985046283",
+        "name": "界立建",
+        "pinned_tweet_id": "1631423026817536000",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1142470160206434306/1710820418",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023314050269278208/_Cfkh0nf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 82236,
+          "following_count": 1702,
+          "like_count": 16130,
+          "listed_count": 320,
+          "media_count": 12103,
+          "tweet_count": 30661
+        },
+        "url": "",
+        "username": "jielijian",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

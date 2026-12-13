@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1254605353838231553",
+    "conversation_id": "2122971246304641157",
+    "created_at": "2026-11-19T01:54:43.000Z",
+    "display_text_range": [
+      8,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T02:54:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123233477873324347"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "888086394710765568",
+          "start": 0,
+          "username": "JHS_FR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123233477873324347",
+    "in_reply_to_user_id": "888086394710765568",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122971246304641157",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JHS_FR 生日快乐呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1437,
+        "media_key": "3_2122971235370123265",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZPFzCbwAEAG0T.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1254605353838231553",
+        "conversation_id": "2122971246304641157",
+        "created_at": "2026-11-19T01:54:43.000Z",
+        "display_text_range": [
+          8,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T02:54:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123233477873324347"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "888086394710765568",
+              "start": 0,
+              "username": "JHS_FR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123233477873324347",
+        "in_reply_to_user_id": "888086394710765568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122971246304641157",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JHS_FR 生日快乐呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122971235370123265"
+          ]
+        },
+        "author_id": "888086394710765568",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2122971246304641157",
+        "created_at": "2026-11-18T08:32:42.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T09:32:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122971246304641157"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/C6OTrS3kyQ",
+              "end": 105,
+              "expanded_url": "https://x.com/JHS_FR/status/2122971246304641157/photo/1",
+              "media_key": "3_2122971235370123265",
+              "start": 82,
+              "url": "https://t.co/C6OTrS3kyQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122971246304641157",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122971235370123265"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1452,
+          "like_count": 94,
+          "quote_count": 0,
+          "reply_count": 32,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "29 了，生日就随便过过，窝已经是中登的年纪了\n\n兜兜转转绕一大圈，距离窝三年前的目标（30 岁前离开老🀄️）也算基本实现了，挺不错\n\n愿今后在新的地方继续成长😇 https://t.co/C6OTrS3kyQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-27T02:56:50.000Z",
+        "description": "卑鄙是卑鄙者的通行证，高尚是高尚者的墓志铭",
+        "id": "1254605353838231553",
+        "is_identity_verified": false,
+        "location": "    Regnum Caelorum",
+        "most_recent_tweet_id": "2123233477873324347",
+        "name": "1713✝️❤️‍🔥",
+        "pinned_tweet_id": "2057299489778499665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254605353838231553/1685890513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745959212579008512/U93V3KMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6104,
+          "following_count": 810,
+          "like_count": 58611,
+          "listed_count": 18,
+          "media_count": 1165,
+          "tweet_count": 10012
+        },
+        "url": "",
+        "username": "sss_1713",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-07-20T17:21:11.000Z",
+        "description": "西北人，带专退学，数地闯荡十年，信奉提桶跑路学，在天主教会慕道半年受洗，在修道静修数月，已脱离且不认同你国地上教会，洁身自好保守，加强身体锻炼，自建武装团体",
+        "id": "888086394710765568",
+        "is_identity_verified": false,
+        "location": "洼地",
+        "most_recent_tweet_id": "2123221309446344826",
+        "name": "小王（提桶跑路版）",
+        "pinned_tweet_id": "2117254112236413054",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/888086394710765568/1788443230",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104907282610110464/ejBCfDut_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 612,
+          "following_count": 718,
+          "like_count": 6958,
+          "listed_count": 2,
+          "media_count": 557,
+          "tweet_count": 2211
+        },
+        "url": "",
+        "username": "JHS_FR",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

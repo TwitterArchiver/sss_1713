@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1254605353838231553",
+    "conversation_id": "2122221161333531076",
+    "created_at": "2026-11-16T06:52:08.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T07:52:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122221161333531076"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/bokuangyi/stat…",
+          "end": 55,
+          "expanded_url": "https://twitter.com/bokuangyi/status/2122161531685331163",
+          "start": 32,
+          "url": "https://t.co/xyzL26ibjY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122221161333531076",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122161531685331163",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "看多了薄瓜瓜的帖子感觉本该古板严肃的政坛人物都变得鲜活起来了。 https://t.co/xyzL26ibjY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1330,
+        "media_key": "3_2122160861536276480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXNuD1QbUAAe2vB.jpg",
+        "width": 1573
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1254605353838231553",
+        "conversation_id": "2122221161333531076",
+        "created_at": "2026-11-16T06:52:08.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T07:52:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122221161333531076"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bokuangyi/stat…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/bokuangyi/status/2122161531685331163",
+              "start": 32,
+              "url": "https://t.co/xyzL26ibjY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122221161333531076",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122161531685331163",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "看多了薄瓜瓜的帖子感觉本该古板严肃的政坛人物都变得鲜活起来了。 https://t.co/xyzL26ibjY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122160861536276480"
+          ]
+        },
+        "author_id": "1710873480",
+        "conversation_id": "2122161531685331163",
+        "created_at": "2026-11-16T02:55:11.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T03:55:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122161531685331163"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/k4UttxmvhO",
+              "end": 88,
+              "expanded_url": "https://x.com/BoKuangyi/status/2122161531685331163/photo/1",
+              "media_key": "3_2122160861536276480",
+              "start": 65,
+              "url": "https://t.co/k4UttxmvhO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122161531685331163",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122160861536276480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "祝妈妈生日快乐。\n\n这些年，我们同框的照片越来越少。不能相聚的日子里，我便把对妈妈的种种回忆寄于笔下，不知不觉也写下了不少长篇。\n\n其中回想起文革年间的你：少年时当过瓦匠，做过号称“一刀准”的屠夫，纺织工。后来阴差阳错，你三顾茅庐拜师学琵琶，竟练到全国数一数二。因为政治缘故，你登不了台，却为新聞电影制片厂的不少影片配过乐。你一曲《十面埋伏》，早已炉火纯青。\n\n为了参加高考，你放下音乐，退回在纺织厂的单位。小学都没读完的你，孤注一掷：专攻语文，舍弃数学，竟一举考进北大法律系。流言随之而来，说你是走后门进的。殊不知那时黑眉爷尚未平反，还顶着“叛徒”的帽子，哪里有门可走？\n\n北大毕业后，你放弃了去哈佛法学院深造的机会，本可与马英九同窗，却随爸爸去了金县。你提着油漆桶亲手刷广告牌；抱着刚出生的我在沙滩上散步，给它取名“金石滩”；看见海边的礁石，又命名为“贝多芬头像”等等。\n\n大连的岁月里，也有因你的执着而换来的最痛苦的一段，但你始终默默支持。更大的打击在沈阳：新政策出台，禁止配偶从事律师行业。那时你的事务所已是国内佼佼者，被迫放下事业，你只能说这是“急流勇退”。在你看来，若不能在社会上有自己的名分，宁可退隐。也正因如此，你才可同我去英国，那六个月是我们母子最快活的时光。\n\n2009年起你病重，卧床一年有余，几乎足不出户，与世隔绝。你把精力转向读书，为调理身体钻研医学，还为我写了一整套哲学历史教材。\n\n回顾重庆那几年。医疗全落在别有用心的人手里。就像《花月杀手》里的奥塞奇人一样，你被人下药，身体日渐虚弱，最终落入圈套。\n\n知者不言，言者不知。谈论妈的人并不认识她，认识她的人又不会谈起。你的形象成了旁人凭空的想象；你的所作所为与外界的叙事，完全是两码事。人们图省事，把你塞进“红颜祸水”这个历史上屡见不鲜的角色。但我知道，名誉这些身外之物，你早已看淡。这份心境，你早就修炼出来了。你目前的一段段是一出悲剧。但路还没有走完。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 231,
+          "impression_count": 264662,
+          "like_count": 1161,
+          "quote_count": 37,
+          "reply_count": 530,
+          "retweet_count": 58
+        },
+        "reply_settings": "everyone",
+        "text": "祝妈妈生日快乐。\n\n这些年，我们同框的照片越来越少。不能相聚的日子里，我便把对妈妈的种种回忆寄于笔下，不知不觉也写下了不少长篇。 https://t.co/k4UttxmvhO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-27T02:56:50.000Z",
+        "description": "卑鄙是卑鄙者的通行证，高尚是高尚者的墓志铭",
+        "id": "1254605353838231553",
+        "is_identity_verified": false,
+        "location": "    Regnum Caelorum",
+        "most_recent_tweet_id": "2122221161333531076",
+        "name": "1713✝️❤️‍🔥",
+        "pinned_tweet_id": "2057299489778499665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254605353838231553/1685890513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745959212579008512/U93V3KMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6119,
+          "following_count": 812,
+          "like_count": 58610,
+          "listed_count": 18,
+          "media_count": 1165,
+          "tweet_count": 10008
+        },
+        "url": "",
+        "username": "sss_1713",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-08-29T20:21:29.000Z",
+        "description": "Retweets are endorsements",
+        "id": "1710873480",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122161531685331163",
+        "name": "Kuangyi (Guagua) Bo",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1864314396966526976/Z0C3pW4g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 178500,
+          "following_count": 371,
+          "like_count": 1929,
+          "listed_count": 308,
+          "media_count": 30,
+          "tweet_count": 339
+        },
+        "url": "",
+        "username": "BoKuangyi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

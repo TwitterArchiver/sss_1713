@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125191683360935936"
+      ]
+    },
+    "author_id": "1254605353838231553",
+    "conversation_id": "2125191693335249277",
+    "created_at": "2026-11-24T11:35:58.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T12:35:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125191693335249277"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Mf6gEj4f7H",
+          "end": 36,
+          "expanded_url": "https://x.com/sss_1713/status/2125191693335249277/photo/1",
+          "media_key": "3_2125191683360935936",
+          "start": 13,
+          "url": "https://t.co/Mf6gEj4f7H"
+        },
+        {
+          "display_url": "x.com/xzzzjpl/status…",
+          "end": 60,
+          "expanded_url": "https://twitter.com/xzzzjpl/status/2103273861928337888",
+          "start": 37,
+          "url": "https://t.co/JsjgpwYZUV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125191693335249277",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125191683360935936"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103273861928337888",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这到底是怎么看出来的…… https://t.co/Mf6gEj4f7H https://t.co/JsjgpwYZUV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 460,
+        "media_key": "3_2125191683360935936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4yk4ZX0AADBUV.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125191683360935936"
+          ]
+        },
+        "author_id": "1254605353838231553",
+        "conversation_id": "2125191693335249277",
+        "created_at": "2026-11-24T11:35:58.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T12:35:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125191693335249277"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Mf6gEj4f7H",
+              "end": 36,
+              "expanded_url": "https://x.com/sss_1713/status/2125191693335249277/photo/1",
+              "media_key": "3_2125191683360935936",
+              "start": 13,
+              "url": "https://t.co/Mf6gEj4f7H"
+            },
+            {
+              "display_url": "x.com/xzzzjpl/status…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/xzzzjpl/status/2103273861928337888",
+              "start": 37,
+              "url": "https://t.co/JsjgpwYZUV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125191693335249277",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125191683360935936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103273861928337888",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这到底是怎么看出来的…… https://t.co/Mf6gEj4f7H https://t.co/JsjgpwYZUV"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1575767611165798403",
+        "conversation_id": "2103273861928337888",
+        "created_at": "2026-09-25T00:02:20.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T01:02:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103273861928337888"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2103273861928337888",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 124,
+          "impression_count": 945796,
+          "like_count": 830,
+          "quote_count": 9,
+          "reply_count": 478,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "照现在这个局面，上海的陈吉宁，很可能无缘下一届常委了。当然了，还需要观察一下。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-27T02:56:50.000Z",
+        "description": "卑鄙是卑鄙者的通行证，高尚是高尚者的墓志铭",
+        "id": "1254605353838231553",
+        "is_identity_verified": false,
+        "location": "    Regnum Caelorum",
+        "most_recent_tweet_id": "2125191693335249277",
+        "name": "1713✝️❤️‍🔥",
+        "pinned_tweet_id": "2057299489778499665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254605353838231553/1685890513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745959212579008512/U93V3KMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6093,
+          "following_count": 806,
+          "like_count": 58604,
+          "listed_count": 18,
+          "media_count": 1168,
+          "tweet_count": 10014
+        },
+        "url": "",
+        "username": "sss_1713",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-30T08:41:01.000Z",
+        "description": "原“中日政经评论”，非反贼，亦非大外宣，只是一个中间偏右的观察者\n投稿信箱（仅供投稿，咨询勿扰：zrzjpl@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@zrzjpl",
+                "end": 23,
+                "expanded_url": "http://www.youtube.com/@zrzjpl",
+                "start": 0,
+                "url": "https://t.co/lL4MO2ewyi"
+              }
+            ]
+          }
+        },
+        "id": "1575767611165798403",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125191485092188201",
+        "name": "政经鲁社长",
+        "pinned_tweet_id": "2017494422070694140",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032816239811375105/xQkOZmeZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 749927,
+          "following_count": 361,
+          "like_count": 3549,
+          "listed_count": 2386,
+          "media_count": 4138,
+          "tweet_count": 16922
+        },
+        "url": "https://t.co/lL4MO2ewyi",
+        "username": "xzzzjpl",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

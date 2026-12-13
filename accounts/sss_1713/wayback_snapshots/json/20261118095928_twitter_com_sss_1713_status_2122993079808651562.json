@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1254605353838231553",
+    "conversation_id": "2122993079808651562",
+    "created_at": "2026-11-18T09:59:28.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T10:59:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122993079808651562"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/qfn8lcfqpj1973…",
+          "end": 39,
+          "expanded_url": "https://twitter.com/qfn8lcfqpj19731/status/2122804735153684981",
+          "start": 16,
+          "url": "https://t.co/BncT1hazU9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122993079808651562",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122804735153684981",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "退休工资“一个月就一两万”🤗🤗 https://t.co/BncT1hazU9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1256,
+        "media_key": "3_2122804727956262912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXW3pylaUAATwrs.jpg",
+        "width": 1072
+      },
+      {
+        "height": 1797,
+        "media_key": "3_2122804727947923456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXW3pyjbEAAPyy8.jpg",
+        "width": 1078
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1254605353838231553",
+        "conversation_id": "2122993079808651562",
+        "created_at": "2026-11-18T09:59:28.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:59:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122993079808651562"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qfn8lcfqpj1973…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/qfn8lcfqpj19731/status/2122804735153684981",
+              "start": 16,
+              "url": "https://t.co/BncT1hazU9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122993079808651562",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122804735153684981",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "退休工资“一个月就一两万”🤗🤗 https://t.co/BncT1hazU9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122804727956262912",
+            "3_2122804727947923456"
+          ]
+        },
+        "author_id": "1832687775122124801",
+        "conversation_id": "2122731685779591515",
+        "created_at": "2026-11-17T21:31:03.000Z",
+        "display_text_range": [
+          8,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T22:31:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122804735153684981"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2058089492343635968",
+              "start": 0,
+              "username": "jsunqdm"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xsijdfET5f",
+              "end": 32,
+              "expanded_url": "https://x.com/qfN8lcfQpj19731/status/2122804735153684981/photo/1",
+              "media_key": "3_2122804727956262912",
+              "start": 9,
+              "url": "https://t.co/xsijdfET5f"
+            },
+            {
+              "display_url": "pic.x.com/xsijdfET5f",
+              "end": 32,
+              "expanded_url": "https://x.com/qfN8lcfQpj19731/status/2122804735153684981/photo/2",
+              "media_key": "3_2122804727947923456",
+              "start": 9,
+              "url": "https://t.co/xsijdfET5f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122804735153684981",
+        "in_reply_to_user_id": "2058089492343635968",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2122804727956262912"
+          },
+          {
+            "media_key": "3_2122804727947923456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 21209,
+          "like_count": 50,
+          "quote_count": 3,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122731685779591515",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jsunqdm https://t.co/xsijdfET5f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-27T02:56:50.000Z",
+        "description": "卑鄙是卑鄙者的通行证，高尚是高尚者的墓志铭",
+        "id": "1254605353838231553",
+        "is_identity_verified": false,
+        "location": "    Regnum Caelorum",
+        "most_recent_tweet_id": "2122993079808651562",
+        "name": "1713✝️❤️‍🔥",
+        "pinned_tweet_id": "2057299489778499665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254605353838231553/1685890513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745959212579008512/U93V3KMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6107,
+          "following_count": 811,
+          "like_count": 58609,
+          "listed_count": 18,
+          "media_count": 1165,
+          "tweet_count": 10009
+        },
+        "url": "",
+        "username": "sss_1713",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-08T07:49:56.000Z",
+        "description": "",
+        "id": "1832687775122124801",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122869003052011651",
+        "name": "cg",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1832687821704065026/4Lk-onpH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 6,
+          "like_count": 28,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 6
+        },
+        "url": "",
+        "username": "qfN8lcfQpj19731",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-23T07:36:16.000Z",
+        "description": "",
+        "id": "2058089492343635968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122821747582058597",
+        "name": "jsu",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065887540046143488/KDM9rEwC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 43,
+          "like_count": 62,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 9
+        },
+        "url": "",
+        "username": "jsunqdm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

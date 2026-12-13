@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1254605353838231553",
+    "conversation_id": "2123232241560277313",
+    "created_at": "2026-11-19T01:49:48.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T02:49:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123232241560277313"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/whyyoutouzhele…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/whyyoutouzhele/status/2123200086264127697",
+          "start": 10,
+          "url": "https://t.co/yACz3LOU0e"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123232241560277313",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123200086264127697",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "依旧有大义不失小礼 https://t.co/yACz3LOU0e"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1386,
+        "media_key": "3_2123199122979090432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXceWmiW8AAM2Pa.jpg",
+        "width": 1128
+      },
+      {
+        "height": 3160,
+        "media_key": "3_2123199362138341378",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXcekheXgAIGNwU.jpg",
+        "width": 3496
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1254605353838231553",
+        "conversation_id": "2123232241560277313",
+        "created_at": "2026-11-19T01:49:48.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T02:49:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123232241560277313"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/whyyoutouzhele…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/whyyoutouzhele/status/2123200086264127697",
+              "start": 10,
+              "url": "https://t.co/yACz3LOU0e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123232241560277313",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123200086264127697",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "依旧有大义不失小礼 https://t.co/yACz3LOU0e"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123199122979090432",
+            "3_2123199362138341378"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "conversation_id": "2123200086264127697",
+        "created_at": "2026-11-18T23:42:02.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T00:42:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123200086264127697"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nivBkilhxZ",
+              "end": 71,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2123200086264127697/photo/1",
+              "media_key": "3_2123199122979090432",
+              "start": 48,
+              "url": "https://t.co/nivBkilhxZ"
+            },
+            {
+              "display_url": "pic.x.com/nivBkilhxZ",
+              "end": 71,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2123200086264127697/photo/2",
+              "media_key": "3_2123199362138341378",
+              "start": 48,
+              "url": "https://t.co/nivBkilhxZ"
+            },
+            {
+              "display_url": "x.com/whyyoutouzhele…",
+              "end": 95,
+              "expanded_url": "https://twitter.com/whyyoutouzhele/status/2123165893861535966",
+              "start": 72,
+              "url": "https://t.co/mABTebMAPR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123200086264127697",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123199122979090432"
+          },
+          {
+            "media_key": "3_2123199362138341378"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 115,
+          "impression_count": 145645,
+          "like_count": 739,
+          "quote_count": 22,
+          "reply_count": 174,
+          "retweet_count": 70
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123165893861535966",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "除了欢迎仪式规格偏低，网友还发现，高市早苗下机时舷梯明显比舱门矮一大截，落差远大于其他领导人。 https://t.co/nivBkilhxZ https://t.co/mABTebMAPR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-27T02:56:50.000Z",
+        "description": "卑鄙是卑鄙者的通行证，高尚是高尚者的墓志铭",
+        "id": "1254605353838231553",
+        "is_identity_verified": false,
+        "location": "    Regnum Caelorum",
+        "most_recent_tweet_id": "2123232241560277313",
+        "name": "1713✝️❤️‍🔥",
+        "pinned_tweet_id": "2057299489778499665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254605353838231553/1685890513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745959212579008512/U93V3KMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6104,
+          "following_count": 810,
+          "like_count": 58610,
+          "listed_count": 18,
+          "media_count": 1165,
+          "tweet_count": 10011
+        },
+        "url": "",
+        "username": "sss_1713",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2123224739867234572",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2118923070316687423",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2284755,
+          "following_count": 1084,
+          "like_count": 10780,
+          "listed_count": 8973,
+          "media_count": 57164,
+          "tweet_count": 64615
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

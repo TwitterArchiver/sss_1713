@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1254605353838231553",
+    "conversation_id": "2120167626311716872",
+    "created_at": "2026-11-10T14:52:07.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T15:52:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120167626311716872"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/shina426qj/sta…",
+          "end": 155,
+          "expanded_url": "https://twitter.com/shina426qj/status/2120119727565795663",
+          "start": 132,
+          "url": "https://t.co/lKN0OFpPTl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120167626311716872",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120119727565795663",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我要是想回你早回了，我以为我哪条帖爆了结果一点开又是你，要是想辩经去找豆包，累了一天想开开心心上个推特结果就看到你的消息我的心情糟糕透了，你很闲吗。\n我这几天真的累的要命，连推特都不怎么发了还要被你揪着大半个月之前的推文挨个上纲上线的回复。\n你能不能对人好一点。 https://t.co/lKN0OFpPTl"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1254605353838231553",
+        "conversation_id": "2120167626311716872",
+        "created_at": "2026-11-10T14:52:07.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T15:52:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120167626311716872"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/shina426qj/sta…",
+              "end": 155,
+              "expanded_url": "https://twitter.com/shina426qj/status/2120119727565795663",
+              "start": 132,
+              "url": "https://t.co/lKN0OFpPTl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120167626311716872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120119727565795663",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我要是想回你早回了，我以为我哪条帖爆了结果一点开又是你，要是想辩经去找豆包，累了一天想开开心心上个推特结果就看到你的消息我的心情糟糕透了，你很闲吗。\n我这几天真的累的要命，连推特都不怎么发了还要被你揪着大半个月之前的推文挨个上纲上线的回复。\n你能不能对人好一点。 https://t.co/lKN0OFpPTl"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2101511910990434304",
+        "conversation_id": "2120119727565795663",
+        "created_at": "2026-11-10T11:41:47.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T12:41:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120119727565795663"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sss_1713/statu…",
+              "end": 120,
+              "expanded_url": "https://twitter.com/sss_1713/status/2114910531945717903",
+              "start": 97,
+              "url": "https://t.co/d5nkwS3qyk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120119727565795663",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114910531945717903",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "梵二教差不多得了\n敢不敢逐一反驳我的观点？\n按照你们这个说法\n因为良十四世自称自己是“教宗”\n所以他就是教宗\n按照你们的说法\n穆斯林人口都还比梵二教徒多呢\n你们要不要相信穆罕默德是真主的使者？ https://t.co/d5nkwS3qyk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-27T02:56:50.000Z",
+        "description": "卑鄙是卑鄙者的通行证，高尚是高尚者的墓志铭",
+        "id": "1254605353838231553",
+        "is_identity_verified": false,
+        "location": "    Regnum Caelorum",
+        "most_recent_tweet_id": "2120167626311716872",
+        "name": "1713✝️❤️‍🔥",
+        "pinned_tweet_id": "2057299489778499665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254605353838231553/1685890513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745959212579008512/U93V3KMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6126,
+          "following_count": 813,
+          "like_count": 58711,
+          "listed_count": 18,
+          "media_count": 1165,
+          "tweet_count": 10004
+        },
+        "url": "",
+        "username": "sss_1713",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-20T03:22:42.000Z",
+        "description": "🇻🇦✝️天主教宗缺，反伊斯兰，反lgbt，反堕胎，反女权，反支，反康米，反泛亚主义者，反自由主义，反世俗化，反伊斯兰，反共和，天主教君主专制者\n@Simonpeterhevn\n本人另一个账号\n网站是真天主教网站，梵二以前天主教圣书，字字句句都在救灵魂。\n本人不承认若望二十三世及其以后的教宗为合法教宗。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 87,
+                "start": 72,
+                "username": "Simonpeterhevn"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "zhentzj.com",
+                "end": 23,
+                "expanded_url": "https://zhentzj.com/",
+                "start": 0,
+                "url": "https://t.co/oolC0USyoR"
+              }
+            ]
+          }
+        },
+        "id": "2101511910990434304",
+        "is_identity_verified": false,
+        "location": "shina",
+        "most_recent_tweet_id": "2120149975455973511",
+        "name": "et cum spiritu tuo🇮🇹🇷🇺🇭🇺🇵🇱🇺🇸🇮🇱🇻🇦✝️",
+        "pinned_tweet_id": "2118128612285272381",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113416258653949952/r0Ucfn2Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 133,
+          "like_count": 22,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 525
+        },
+        "url": "https://t.co/oolC0USyoR",
+        "username": "shina426qj",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

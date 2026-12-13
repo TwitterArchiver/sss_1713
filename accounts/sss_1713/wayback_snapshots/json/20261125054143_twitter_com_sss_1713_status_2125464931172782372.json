@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1254605353838231553",
+    "conversation_id": "2125464931172782372",
+    "created_at": "2026-11-25T05:41:43.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T06:41:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125464931172782372"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1497481140915290115",
+          "start": 3,
+          "username": "karasu_ga_warau"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125464931172782372",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 120
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125226974872310199",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @karasu_ga_warau: 我想請求你：\n\n不要忘記那場大火中死去的維吾爾人；不要忘記那些被鐵鍊鎖住的母親；不要忘記貴州深夜那輛開往隔離點的大巴、和二十七個再也沒能回家的人。\n\n不要忘記西安醫院門外失去孩子的母親；不要忘記上海封城時一聲聲無人應答的求救；不要忘記那…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 134766,
+        "height": 1920,
+        "media_key": "13_2125226585468846080",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125226585468846080/img/qAe89exhFkJxt2cn.jpg",
+        "public_metrics": {
+          "view_count": 11724
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125226585468846080/vid/avc1/720x1280/IySOqpHIhM6Epfv6.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125226585468846080/pl/xZlwyjgU_hZVxZiL.m3u8?v=3af"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125226585468846080/vid/avc1/480x852/PULjgLPDo08l-kD9.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125226585468846080/vid/avc1/320x568/AJqjIyBthFun_iwK.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125226585468846080/vid/avc1/1080x1920/DMFPywyvdR6ImMEs.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1254605353838231553",
+        "conversation_id": "2125464931172782372",
+        "created_at": "2026-11-25T05:41:43.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:41:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125464931172782372"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1497481140915290115",
+              "start": 3,
+              "username": "karasu_ga_warau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125464931172782372",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 120
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125226974872310199",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @karasu_ga_warau: 我想請求你：\n\n不要忘記那場大火中死去的維吾爾人；不要忘記那些被鐵鍊鎖住的母親；不要忘記貴州深夜那輛開往隔離點的大巴、和二十七個再也沒能回家的人。\n\n不要忘記西安醫院門外失去孩子的母親；不要忘記上海封城時一聲聲無人應答的求救；不要忘記那…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125226585468846080"
+          ]
+        },
+        "author_id": "1497481140915290115",
+        "conversation_id": "2125226974872310199",
+        "created_at": "2026-11-24T13:56:10.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:56:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125226974872310199"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yLjyeyesNi",
+              "end": 162,
+              "expanded_url": "https://x.com/karasu_ga_warau/status/2125226974872310199/video/1",
+              "media_key": "13_2125226585468846080",
+              "start": 139,
+              "url": "https://t.co/yLjyeyesNi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125226974872310199",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2125226585468846080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我想請求你：\n\n不要忘記那場大火中死去的維吾爾人；不要忘記那些被鐵鍊鎖住的母親；不要忘記貴州深夜那輛開往隔離點的大巴、和二十七個再也沒能回家的人。\n\n不要忘記西安醫院門外失去孩子的母親；不要忘記上海封城時一聲聲無人應答的求救；不要忘記那些被封條堵住的門、和無數條被刪去的消息。\n\n不要忘記李文亮；\n不要忘記彭載舟；\n不要忘記陳品霖。\n\n四年過去了，我們仍然要生活，仍然要相愛、歡笑、走向遠方。\n\n但如果有一天所有的照片都被刪去、所有的名字都被抹去、所有的聲音都漸漸消失，希望還有人能夠說：「我記得。」\n\n——————————\n\n對了！我最近開始用IG了。思考了很久，還是決定打算更多用親口講述的方式，來分享一些人權和抗爭相關的事情。歡迎到那邊追蹤我：reixia_2022"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 84,
+          "impression_count": 24823,
+          "like_count": 817,
+          "quote_count": 6,
+          "reply_count": 25,
+          "retweet_count": 120
+        },
+        "reply_settings": "everyone",
+        "text": "我想請求你：\n\n不要忘記那場大火中死去的維吾爾人；不要忘記那些被鐵鍊鎖住的母親；不要忘記貴州深夜那輛開往隔離點的大巴、和二十七個再也沒能回家的人。\n\n不要忘記西安醫院門外失去孩子的母親；不要忘記上海封城時一聲聲無人應答的求救；不要忘記那些被封條堵住的門、和無數條被刪去的消息。 https://t.co/yLjyeyesNi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-27T02:56:50.000Z",
+        "description": "卑鄙是卑鄙者的通行证，高尚是高尚者的墓志铭",
+        "id": "1254605353838231553",
+        "is_identity_verified": false,
+        "location": "    Regnum Caelorum",
+        "most_recent_tweet_id": "2125464931172782372",
+        "name": "1713✝️❤️‍🔥",
+        "pinned_tweet_id": "2057299489778499665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254605353838231553/1685890513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745959212579008512/U93V3KMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6095,
+          "following_count": 807,
+          "like_count": 58606,
+          "listed_count": 18,
+          "media_count": 1168,
+          "tweet_count": 10015
+        },
+        "url": "",
+        "username": "sss_1713",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-26T07:59:00.000Z",
+        "description": "Proud Chinese communism survivor | Proud Feminist | Proud Queer (she/they) | May all the justice live in peace, love in peace and rest in peace.",
+        "id": "1497481140915290115",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125463930034098467",
+        "name": "夏巢川 Rei Xia",
+        "pinned_tweet_id": "1814038292738035893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1497481140915290115/1645863117",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1798095968576958464/DJkGIkQO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29439,
+          "following_count": 1317,
+          "like_count": 10777,
+          "listed_count": 124,
+          "media_count": 597,
+          "tweet_count": 6209
+        },
+        "url": "",
+        "username": "karasu_ga_warau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
